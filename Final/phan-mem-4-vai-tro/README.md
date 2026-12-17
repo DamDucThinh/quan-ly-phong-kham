@@ -7,7 +7,7 @@ Phần mềm cho phòng khám đa khoa nhỏ, viết bằng PHP thuần và MySQ
 - **Bác sĩ**: xem hàng chờ khám của mình, gọi bệnh nhân vào khám, xem lịch sử khám, ghi kết quả khám, kê đơn, in phiếu; xem lịch làm việc.
 - **Quản trị**: quản lý bác sĩ, lịch làm việc, danh mục thuốc, tài khoản người dùng (tạo, sửa, khóa), xem báo cáo lượt khám và thuốc đã kê.
 
-Phần mềm bản trước nằm ở thư mục `../phan-mem/`, dùng CSDL `phong_kham`. Bản này dùng CSDL riêng `phong_kham_4_vai_tro` nên hai bản chạy song song được.
+Phần mềm bản trước (5 vai trò) nằm ở thư mục `../../Beta/ban-5-vai-tro/phan-mem/`, dùng CSDL `phong_kham`. Bản này dùng CSDL riêng `phong_kham_4_vai_tro` nên hai bản chạy song song được.
 
 ## Cần có
 

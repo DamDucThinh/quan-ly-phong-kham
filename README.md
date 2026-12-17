@@ -4,16 +4,16 @@
 
 ## Nội dung
 
+Bản mới nhất (4 vai trò) nằm trong `Final/`; các bản cũ hơn nằm trong `Beta/`, giữ để tham khảo.
+
 | Thư mục / file | Nội dung |
 |---|---|
-| `03_BaoCaoDAHP2_NichegHopitalfinal.docx` | Báo cáo tiểu luận (bản 4 vai trò) |
-| `ban-nang-cao-4-vai-tro/` | Sơ đồ bản 4 vai trò: BFD, DFD mức 0 (theo sơ đồ giảng viên vẽ), mức 1, mức 2, ERD, lược đồ CSDL, userflow (ảnh PNG 01–15) |
-| `nguon-4-vai-tro/` | File nguồn sơ đồ (`ve-*.py`, `.gv`, `.svg`), ảnh giao diện, công cụ dựng báo cáo và kịch bản kiểm thử |
-| `phan-mem-4-vai-tro/` | Phần mềm bản 4 vai trò (xem [phan-mem-4-vai-tro/README.md](phan-mem-4-vai-tro/README.md)) |
-| `De-tai-4-BFD-DFD-quan-ly-phong-kham.docx` | Báo cáo đề tài bản đầu |
-| `ban-don-gian/` | BFD và DFD bản đơn giản (ảnh PNG, file nguồn trong `ban-don-gian/nguon/`) |
-| `ban-nang-cao/`, `nguon/` | BFD, DFD và userflow bản trước (mô hình 2 người dùng) và file nguồn |
-| `phan-mem/` | Phần mềm bản trước, giữ để tham khảo |
+| `Final/03_BaoCaoDAHP2_NichegHopitalfinal.docx` | Báo cáo tiểu luận (bản 4 vai trò) |
+| `Final/ban-nang-cao-4-vai-tro/` | Sơ đồ bản 4 vai trò: BFD, DFD mức 0 (theo sơ đồ giảng viên vẽ), mức 1, mức 2, ERD, lược đồ CSDL, userflow (ảnh PNG 01–15) |
+| `Final/nguon-4-vai-tro/` | File nguồn sơ đồ (`ve-*.py`, `.gv`, `.svg`), ảnh giao diện, công cụ dựng báo cáo và kịch bản kiểm thử |
+| `Final/phan-mem-4-vai-tro/` | Phần mềm bản 4 vai trò (xem [Final/phan-mem-4-vai-tro/README.md](Final/phan-mem-4-vai-tro/README.md)) |
+| `Beta/ban-2-nguoi-dung/` | Bản mô hình 2 người dùng: BFD, DFD, userflow (`ban-nang-cao/`), file nguồn (`nguon/`), phần mềm (`phan-mem/`), báo cáo đề tài bản đầu |
+| `Beta/ban-don-gian/` | BFD và DFD bản đơn giản (ảnh PNG, file nguồn trong `nguon/`) |
 | `tong-ket-phien-lam-viec.md` | Ghi chú các phiên làm việc |
 
 ### Sơ đồ bản 4 vai trò
@@ -30,11 +30,11 @@ Bệnh nhân tự đặt, đổi, hủy lịch hẹn và xem kết quả khám, 
 Chạy thử (cần PHP 8.1+ và MySQL 8):
 
 ```
-cd phan-mem-4-vai-tro
+cd Final/phan-mem-4-vai-tro
 php database/cai-dat.php
 php -S localhost:8000 -t public
 ```
 
 Mở http://localhost:8000. Mật khẩu mọi tài khoản mẫu là `matkhau`: `quantri01` (Quản trị), `nhanvien01` (Nhân viên), `bacsi01`–`bacsi05` (Bác sĩ), `0905447812` (Bệnh nhân).
 
-Hướng dẫn cài bằng XAMPP, danh sách màn hình và quy tắc nghiệp vụ: xem [phan-mem-4-vai-tro/README.md](phan-mem-4-vai-tro/README.md).
+Hướng dẫn cài bằng XAMPP, danh sách màn hình và quy tắc nghiệp vụ: xem [Final/phan-mem-4-vai-tro/README.md](Final/phan-mem-4-vai-tro/README.md).

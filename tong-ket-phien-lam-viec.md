@@ -130,3 +130,18 @@ phan-mem/
   - `phan-mem-4-vai-tro/`: vai trò `QT`, `NV`, `BS`, `BN`; thư mục `quan-tri/`, `nhan-vien/`; bỏ trang Dược sĩ, bảng `nhap_kho`, cột tồn kho và cấp phát. CSDL riêng **`phong_kham_4_vai_tro`** (bản 5 vai trò vẫn chạy với `phong_kham`). Tài khoản: `quantri01`, `nhanvien01`, `bacsi01`–`05`, `0905447812` (mật khẩu `matkhau`). 15 ca kiểm thử Playwright đều đạt (`nguon-4-vai-tro/kiem-thu-quy-trinh.py`, kết quả ở `anh-giao-dien/kiem-thu.json`); CSDL đã cài lại sạch sau kiểm thử.
   - Báo cáo `03_BaoCaoDAHP2_NichegHopitalfinal.docx` dựng lại phần thân (71 trang) bằng `nguon-4-vai-tro/dung-bao-cao.py` (nội dung ở `noi-dung-bao-cao.py`), giữ nguyên bìa, nhận xét, lời cảm ơn, nhật ký; bản trước khi sửa ở `sao-luu/`. Chạy: `uv run --no-project --python 3.12 --with python-docx --with pymupdf --with pillow python dung-bao-cao.py` trong `nguon-4-vai-tro/` (đóng Word trước).
 - Còn dở: slide và video vẫn theo bản cũ; nhật ký thực hiện chưa thêm dòng cho việc chuyển sang 4 vai trò; chưa đẩy GitHub.
+
+## 10. Phiên 17/12/2026: sắp xếp thư mục Final / Beta
+
+Mọi đường dẫn ở các mục trên là vị trí cũ. Từ phiên này:
+
+| Vị trí mới | Gồm |
+|---|---|
+| `Final/` (bản 4 vai trò, mới nhất) | `03_BaoCaoDAHP2_NichegHopitalfinal.docx`, `03_MauBaoCaoDAHP2.docx`, `ban-nang-cao-4-vai-tro/`, `nguon-4-vai-tro/`, `phan-mem-4-vai-tro/`, `sao-luu/` |
+| `Beta/ban-5-vai-tro/` | `ban-nang-cao-nhieu-vai-tro/`, `nguon-nhieu-vai-tro/`, `phan-mem/` (bản 5 vai trò, chưa commit, chỉ có trên máy) |
+| `Beta/ban-2-nguoi-dung/` | `ban-nang-cao/`, `nguon/`, `phan-mem/` (lấy lại từ git, commit `f7dffb2`), `03_BaoCaoDAHP2_NichegHopital.docx` (30/10), `De-tai-4-…docx`, slide, video mp4, `video-gioi-thieu/` |
+| `Beta/ban-don-gian/` | Như cũ |
+
+- Script trong `Final/nguon-4-vai-tro/` dùng đường dẫn `../…` tới các thư mục cùng nằm trong `Final/`, nên vẫn chạy bình thường. Chạy phần mềm: `cd Final/phan-mem-4-vai-tro && php -S localhost:8000 -t public`.
+- Đã kiểm tra: slide `Slide-thuyet-trinh-NichegHopital.pptx` là bản 2 người dùng (2 tác nhân, 20 màn hình, 12/12 ca kiểm thử, tài khoản `quanly01`), **chưa có slide cho bản 4 vai trò**. Video cũng vậy.
+- GitHub: chỉ ghi việc chuyển chỗ các file đã có trên kho; bản 5 vai trò, slide, video, báo cáo 30/10, mẫu báo cáo, `sao-luu/` vẫn chỉ nằm trên máy.
