@@ -9,8 +9,9 @@ Bản mới nhất (4 vai trò) nằm trong `Final/`; các bản cũ hơn nằm 
 | Thư mục / file | Nội dung |
 |---|---|
 | `Final/03_BaoCaoDAHP2_NichegHopitalfinal.docx` | Báo cáo tiểu luận (bản 4 vai trò) |
+| `Final/Slide-thuyet-trinh-NichegHopital.pptx` | Slide thuyết trình (bản 4 vai trò, 19 slide theo 4 chương của báo cáo, có ghi chú thuyết trình) |
 | `Final/ban-nang-cao-4-vai-tro/` | Sơ đồ bản 4 vai trò: BFD, DFD mức 0 (theo sơ đồ giảng viên vẽ), mức 1, mức 2, ERD, lược đồ CSDL, userflow (ảnh PNG 01–15) |
-| `Final/nguon-4-vai-tro/` | File nguồn sơ đồ (`ve-*.py`, `.gv`, `.svg`), ảnh giao diện, công cụ dựng báo cáo và kịch bản kiểm thử |
+| `Final/nguon-4-vai-tro/` | File nguồn sơ đồ (`ve-*.py`, `.gv`, `.svg`), ảnh giao diện, công cụ dựng báo cáo (`dung-bao-cao.py`), dựng slide (`dung-slide.js`) và kịch bản kiểm thử |
 | `Final/phan-mem-4-vai-tro/` | Phần mềm bản 4 vai trò (xem [Final/phan-mem-4-vai-tro/README.md](Final/phan-mem-4-vai-tro/README.md)) |
 | `Beta/ban-2-nguoi-dung/` | Bản mô hình 2 người dùng: BFD, DFD, userflow (`ban-nang-cao/`), file nguồn (`nguon/`), phần mềm (`phan-mem/`), báo cáo đề tài bản đầu |
 | `Beta/ban-don-gian/` | BFD và DFD bản đơn giản (ảnh PNG, file nguồn trong `nguon/`) |
