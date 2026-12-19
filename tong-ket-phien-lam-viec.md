@@ -147,3 +147,10 @@ Mọi đường dẫn ở các mục trên là vị trí cũ. Từ phiên này:
 - GitHub: chỉ ghi việc chuyển chỗ các file đã có trên kho; bản 5 vai trò, slide, video, báo cáo 30/10, mẫu báo cáo, `sao-luu/` vẫn chỉ nằm trên máy.
 - Slide mới cho bản 4 vai trò: `Final/Slide-thuyet-trinh-NichegHopital.pptx`, 19 slide theo 4 chương báo cáo, **không có phần kiểm thử** và không có slide công nghệ/cấu trúc chương trình (người dùng yêu cầu bỏ kiểm thử khỏi slide và báo cáo; báo cáo vốn đã không còn phần này). Dựng bằng `Final/nguon-4-vai-tro/dung-slide.js` (pptxgenjs; chạy `NODE_PATH=<node_modules có pptxgenjs, react, react-dom, react-icons, sharp> node dung-slide.js` trong `nguon-4-vai-tro/`). Người dùng đã sửa tay dòng trên tiêu đề ở bìa thành "HỌC PHẦN PHÂN TÍCH THIẾT KẾ HỆ THỐNG · ĐỀ TÀI 4", script đã sửa theo. Chạy lại script sẽ ghi đè file slide: nếu người dùng sửa tay thêm thì hỏi trước.
 - Nhật ký thực hiện trong báo cáo, dòng 8–9 ghi ngày 11/06/2026 (có thể là 06/11/2026), chưa sửa.
+
+## 11. Phiên 19/12/2026: cập nhật `03_BaoCaoDAHP2_NichegHopital.docx` ở thư mục gốc
+
+- Người dùng đặt ở thư mục gốc một bản báo cáo cũ (mô hình 2 người dùng, giống `Final/sao-luu/…-truoc-5-vai-tro.docx`, chỉ khác số trang mục lục) và yêu cầu sửa theo bản mới nhất; tên, nhóm, thông tin bìa giữ nguyên.
+- Đã dựng lại phần thân theo bản 4 vai trò bằng `dung-bao-cao.py` (thêm biến môi trường `GOC_BAO_CAO` để chọn file gốc). Phần đầu (bìa, nhận xét, lời cảm ơn, nhật ký) giữ nguyên chữ của người dùng; phần thân giống `Final/03_BaoCaoDAHP2_NichegHopitalfinal.docx`, 71 trang, không có phần kiểm thử. Bản trước khi sửa: `Final/sao-luu/03_BaoCaoDAHP2_NichegHopital-truoc-sua-19-12.docx`.
+- Mục lục, danh mục bảng/hình và số chú thích đã được cố định thành chữ thường (`co_dinh_truong.py`, cũng chạy ở cuối `dung-bao-cao.py`); số trang lấy theo bản xuất PDF của LibreOffice, chưa đối chiếu được bằng Word.
+- Người dùng duyệt: file này đã thay thế `Final/03_BaoCaoDAHP2_NichegHopitalfinal.docx` (thư mục gốc không còn file báo cáo) và được đẩy lên GitHub.

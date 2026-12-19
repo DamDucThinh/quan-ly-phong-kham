@@ -17,7 +17,7 @@ from docx.oxml.ns import qn
 
 from bao_cao_xml import RONG_DOC, ThanBaoCao, X, chay
 
-GOC = '../sao-luu/03_BaoCaoDAHP2_NichegHopitalfinal-truoc-5-vai-tro.docx'
+GOC = os.environ.get('GOC_BAO_CAO', '../sao-luu/03_BaoCaoDAHP2_NichegHopitalfinal-truoc-5-vai-tro.docx')  # đặt GOC_BAO_CAO để dựng từ file gốc khác
 RA = os.environ.get('RA_BAO_CAO', '../03_BaoCaoDAHP2_NichegHopitalfinal.docx')  # đặt RA_BAO_CAO để chạy thử ra file khác
 HINH = '../ban-nang-cao-4-vai-tro/'
 ANH = 'anh-giao-dien/'
@@ -251,3 +251,11 @@ for e in doc.element.body.iter(qn('w:hyperlink')):
         dien += 1
 doc.save(RA)
 print('Đã điền số trang cho', dien, 'dòng; phần thân bắt đầu ở trang', so_trang(k_than), '; tổng', len(pdf), 'trang')
+
+# Cố định mọi trường (mục lục, danh mục, số chú thích) thành chữ thường để Word không tự tính lại
+from co_dinh_truong import co_dinh
+
+doc = Document(RA)
+don, phuc = co_dinh(doc)
+doc.save(RA)
+print('Đã cố định', don, 'trường đơn,', phuc, 'trường phức')
